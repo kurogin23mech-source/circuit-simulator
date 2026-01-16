@@ -1,0 +1,15 @@
+# Cloudflare Pages 設定
+name = "circuit-simulator"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "dist"
+
+# D1 Database バインディング
+[[d1_databases]]
+binding = "DB"
+database_name = "circuit-simulator-db"
+database_id = "0ce04f48-4b24-4544-bc23-18296fc7b0f1"
+
+# R2 バケット バインディング
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "circuit-simulator-files"
